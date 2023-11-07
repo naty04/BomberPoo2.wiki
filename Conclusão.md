@@ -1,0 +1,3 @@
+Implementar padrões de projeto e princípios de design é desafiador no início, mas uma vez que são aplicados, o código se torna mais organizado e fácil de manusear. Eles ajudam a promover a flexibilidade e extensibilidade do software, tornando-o mais adaptável a mudanças futuras.
+
+No código do Bomberman, algumas das dificuldades encontradas podem incluir a necessidade de lidar com múltiplos objetos e interações complexas entre eles, como jogadores, bombas e paredes. Além disso, criar uma interface agradável e funcional também foi um desafio.
