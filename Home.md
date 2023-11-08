@@ -1,4 +1,4 @@
-Introdução:
+#Introdução:
 
 O jogo Bomber foi inspirado no jogo clássico Bomberman, procurei criar esse projeto pois se trata de um jogo clássico que fez parte da minha infância. O objetivo principal do jogo é explorar um labirinto, e coletar pontos ao explodir outro jogador usando bombas ou ao explodir paredes destrutíveis. Vence a partida o primeiro jogador a chegar a 100 pontos. Quando o jogo é aberto, cria-se um labirinto aleatório.
 
