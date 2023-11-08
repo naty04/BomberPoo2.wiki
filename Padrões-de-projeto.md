@@ -44,20 +44,6 @@ bombas.add(bomba);
 //...
 bombacommand.colocarBomba(tabuleiro, jogador1, jogador2, 3000); // 3 segundos até a explosão.`
 
-## Padrão Singleton
-O padrão Singleton é um padrão de projeto de criação que garante a existência de apenas uma instância de uma classe em um programa, fornecendo um ponto de acesso global para essa instância. 
-
-Código: `public class Bomber extends JPanel implements ActionListener {
-     ...
-    private static Bomber instance;
-
-    public static Bomber getInstance() {
-        if (instance == null) {
-            instance = new Bomber();
-        }
-        return instance;
-    }`
-
 ## Padrão Memento
 O padrão Memento é um padrão de projeto que permite capturar e externalizar o estado interno de um objeto, de modo que o objeto possa ser restaurado para esse estado posteriormente. 
 
