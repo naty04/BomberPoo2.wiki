@@ -47,10 +47,11 @@ bombacommand.colocarBomba(tabuleiro, jogador1, jogador2, 3000); // 3 segundos at
 ## Padrão Memento
 O padrão Memento é um padrão de projeto que permite capturar e externalizar o estado interno de um objeto, de modo que o objeto possa ser restaurado para esse estado posteriormente. 
 
-Código: `public void salvarJogo() {
-    GameState gameState = new GameState(this.tabuleiro, this.bombas, this.jogador1, this.jogador2);
-//...
-}`
+Código: ` public void salvarJogo() {
+        GameStateMemento gameState = new GameStateMemento(tabuleiro, bombas, jogador1, jogador2);
+        GameSaveLoad.saveGameState(gameState, "salvar.dat");
+        System.out.println("Jogo salvo com sucesso!");
+    }`
 
 
 
