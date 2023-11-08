@@ -4,5 +4,5 @@ O jogo Bomber foi inspirado no jogo clássico Bomberman, procurei criar esse pro
 
 Movimentação dos jogadores: Jogador 1: Setas direcionais: As setas esquerda, direita, cima e baixo controlam o movimento do jogador 1 pelo labirinto. Barra de espaço: Pressionar a barra de espaço permite que o jogador 1 coloque uma bomba no local atual.
 
-Jogador 2: Teclas "W", "A", "S" e "D": Estas teclas controlam o movimento do jogador 2 pelo labirinto. Tecla "ESPACE": Permite que o jogador 2 coloque uma bomba no local atual.
+Jogador 2: Teclas "W", "A", "S" e "D": Estas teclas controlam o movimento do jogador 2 pelo labirinto. Tecla "Enter": Permite que o jogador 2 coloque uma bomba no local atual.
 
