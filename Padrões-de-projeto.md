@@ -1,13 +1,13 @@
 ## Padrão Factory
 O padrão Factory Method define uma interface para criação de objetos, mas permite que as subclasses alterem o tipo de objetos que serão criados.
 
-Código: ´public class PlayerFactory implements Serializable {
+Código: ´ public class PlayerFactory implements Serializable {
     public Player createPlayer(int x, int y, int vida, int score, Bomber jogo) {
         Player player = new Player(x, y, vida, score, jogo);
         player.setPlayerState(x, y, vida, score); // Configura o estado do jogador
         return player;
     }
-}´
+} ´
 
 ## Padrão Observer
  O padrão Observer é um padrão comportamental que define uma relação de um para muitos entre objetos, de modo que quando um objeto sofre uma alteração de estado, todos os seus dependentes são notificados e atualizados automaticamente.
@@ -53,9 +53,9 @@ Código: `public class Bomber extends JPanel implements ActionListener {
 
     public static Bomber getInstance() {
         if (instance == null) {
-            `instance = new Bomber();
+            instance = new Bomber();
         }
-        return instance;`
+        return instance;
     }`
 
 ## Padrão Memento
