@@ -6,3 +6,5 @@ Movimentação dos jogadores: Jogador 1: Setas direcionais: As setas esquerda, d
 
 Jogador 2: Teclas "W", "A", "S" e "D": Estas teclas controlam o movimento do jogador 2 pelo labirinto. Tecla "Enter": Permite que o jogador 2 coloque uma bomba no local atual.
 
+O jogo possui possibilidade de dar start, pausar, salvar o jogo e carregá-lo em uma próxima partida.
+
