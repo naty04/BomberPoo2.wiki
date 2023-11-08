@@ -8,3 +8,4 @@ Jogador 2: Teclas "W", "A", "S" e "D": Estas teclas controlam o movimento do jog
 
 O jogo possui possibilidade de dar start, pausar, salvar o jogo e carregá-lo em uma próxima partida.
 
+![_0e05aa66-c053-432d-916b-9a6af9da5018](https://github.com/naty04/BomberPoo2/assets/66446488/187c186f-58cd-4a5a-a024-34e364af2d02)
